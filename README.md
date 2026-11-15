@@ -16,9 +16,10 @@
 
 - 🌐 **Live Demo (Centralized Monolith):** [https://interlock-mv9m.onrender.com](https://interlock-mv9m.onrender.com)
 - 📸 **Application Showcase:** [#application-showcase](#-application-showcase)
-- 📄 **Full Benchmark Report:** [`benchmarking/results/BENCHMARK_REPORT.md`](./benchmarking/results/BENCHMARK_REPORT.md)
+- 📘 **Complete Deep-Dive Documentation:** [`docs/COMPLETE_DEEP_DIVE.md`](./docs/COMPLETE_DEEP_DIVE.md)
 - 🏗️ **Architecture Deep-Dive:** [`docs/DISTRIBUTED_ARCHITECTURE.md`](./docs/DISTRIBUTED_ARCHITECTURE.md)
 - 🧪 **Benchmarking Engine Guide:** [`docs/BENCHMARKING_GUIDE.md`](./docs/BENCHMARKING_GUIDE.md)
+- 📄 **Full Benchmark Report:** [`benchmarking/results/BENCHMARK_REPORT.md`](./benchmarking/results/BENCHMARK_REPORT.md)
 - 📝 **Engineering Notes:** [`IMPLEMENTATION_NOTES.md`](./IMPLEMENTATION_NOTES.md)
 
 ---
